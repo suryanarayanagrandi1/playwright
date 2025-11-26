@@ -18,9 +18,9 @@ const config=({
   
   browserName : 'chromium',
   headless:false, 
-  screenshots:'retain-on-failure', // 'on', 'off', 'only-on-failure'
+  screenshots:'on', // 'on', 'off', 'only-on-failure'
 
-  trace:'retain-on-failure', // 'on', 'off', 'retain-on-failure'
+  trace:'on', // 'on', 'off', 'retain-on-failure'
   
 
 
